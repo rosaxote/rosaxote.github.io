@@ -151,7 +151,7 @@ If individual humans are a proxy for parameters -- with their distillation and w
 
 This seems like an inflection point for hockey stick growth, and a phase change in terms of capability.<sup>3</sup>
 
-*Related topic: [context-rot](https://rosaxote.github.io/main/2026/08/04/context-rot.html).*
+*Next up: [context-rot](https://rosaxote.github.io/main/2026/08/04/context-rot.html)!*
 
 
 <hr>
